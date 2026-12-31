@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MENZ — Clothes, Shoes & Accessories</title>
+    <meta
+      name="description"
+      content="MENZ is a men's fashion brand for clothes, shoes, and accessories. Shop tailored everyday pieces made to last."
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#shop">Skip to shop</a>
+
+    <div class="announce">
+      <p>Free shipping on orders over $150 · Easy 30-day returns</p>
+    </div>
+
+    <header class="header" id="top">
+      <div class="header-inner">
+        <a class="logo" href="#top">MENZ</a>
+        <nav class="nav" aria-label="Primary">
+          <a href="#shop" data-jump="all">Shop</a>
+          <a href="#shop" data-jump="clothes">Clothes</a>
+          <a href="#shop" data-jump="shoes">Shoes</a>
+          <a href="#shop" data-jump="accessories">Accessories</a>
+          <a href="#about">About</a>
+        </nav>
+        <div class="header-actions">
+          <button class="cart-btn" type="button" id="open-cart" aria-label="Open cart">
+            <span>Bag</span>
+            <span class="cart-count" id="cart-count">0</span>
+          </button>
+          <button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="mobile-nav">
+            <span class="menu-lines" aria-hidden="true"></span>
+            Menu
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#shop" data-jump="all">Shop</a>
+      <a href="#shop" data-jump="clothes">Clothes</a>
+      <a href="#shop" data-jump="shoes">Shoes</a>
+      <a href="#shop" data-jump="accessories">Accessories</a>
+      <a href="#about">About</a>
+      <a href="#visit">Visit</a>
+    </div>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Men's fashion · Est. 2026</p>
+          <h1>Clothes, shoes, and the pieces that finish the look.</h1>
+          <p class="lede">
+            MENZ is built for everyday dressing: sharp clothes, reliable shoes, and accessories with a quiet finish.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-dark" href="#shop" data-jump="all">Shop the collection</a>
+            <a class="btn btn-ghost" href="#categories">Browse categories</a>
+          </div>
+          <dl class="hero-stats">
+            <div>
+              <dt>15</dt>
+              <dd>Core pieces</dd>
+            </div>
+            <div>
+              <dt>3</dt>
+              <dd>Categories</dd>
+            </div>
+            <div>
+              <dt>30</dt>
+              <dd>Day returns</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <figure class="hero-frame hero-frame-main">
+            <img
+              src="https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?auto=format&fit=crop&w=1400&q=80"
+              alt="Man in a denim jacket and white tee"
+            />
+            <figcaption>Everyday tailoring</figcaption>
+          </figure>
+          <figure class="hero-frame hero-frame-side">
+            <img
+              src="https://images.unsplash.com/photo-1490114538077-0a7f8cb49891?auto=format&fit=crop&w=800&q=80"
+              alt=""
+            />
+            <figcaption>Atelier</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="categories" id="categories">
+        <div class="section-head">
+          <p class="eyebrow">The edit</p>
+          <h2>Three things we make well.</h2>
+        </div>
+        <div class="category-grid">
+          <a class="category-card" href="#shop" data-jump="clothes">
+            <img
+              src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&q=80"
+              alt="Tailored navy jacket on a hanger"
+            />
+            <div class="category-label">
+              <span>01</span>
+              <h3>Clothes</h3>
+              <p>Shirts, knits, trousers, and outerwear.</p>
+            </div>
+          </a>
+          <a class="category-card" href="#shop" data-jump="shoes">
+            <img
+              src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=900&q=80"
+              alt="Pair of clean white sneakers"
+            />
+            <div class="category-label">
+              <span>02</span>
+              <h3>Shoes</h3>
+              <p>Boots, derbies, loafers, and sneakers.</p>
+            </div>
+          </a>
+          <a class="category-card" href="#shop" data-jump="accessories">
+            <img
+              src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=900&q=80"
+              alt="Steel wristwatch on a dark surface"
+            />
+            <div class="category-label">
+              <span>03</span>
+              <h3>Accessories</h3>
+              <p>Belts, watches, sunglasses, and small leather goods.</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section class="shop" id="shop">
+        <div class="section-head shop-head">
+          <div>
+            <p class="eyebrow">Shop</p>
+            <h2>The collection</h2>
+          </div>
+          <div class="filters" role="tablist" aria-label="Filter products">
+            <button type="button" class="filter is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter" data-filter="clothes" role="tab" aria-selected="false">Clothes</button>
+            <button type="button" class="filter" data-filter="shoes" role="tab" aria-selected="false">Shoes</button>
+            <button type="button" class="filter" data-filter="accessories" role="tab" aria-selected="false">Accessories</button>
+          </div>
+        </div>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        <p class="empty-note" id="empty-note" hidden>Nothing in this category yet.</p>
+      </section>
+
+      <section class="about" id="about">
+        <div class="about-copy">
+          <p class="eyebrow">About MENZ</p>
+          <h2>A smaller wardrobe, chosen with more care.</h2>
+          <p>
+            MENZ started as a straightforward idea: men's clothes, shoes, and accessories that work together without shouting.
+            We keep the range short, the cuts clean, and the materials easy to live in.
+          </p>
+          <ul class="about-list">
+            <li>Clothes cut for an easy, tailored fit</li>
+            <li>Shoes made for the week, not just the weekend</li>
+            <li>Accessories that finish an outfit and stay useful</li>
+          </ul>
+        </div>
+        <figure class="about-photo">
+          <img
+            src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1100&q=80"
+            alt="Man in a dark suit standing by a window"
+          />
+        </figure>
+      </section>
+
+      <section class="visit" id="visit">
+        <div>
+          <p class="eyebrow">Visit & contact</p>
+          <h2>The studio shop</h2>
+          <p>14 Mercer Street, New York. Open Tuesday to Saturday, 11–7.</p>
+          <p><a href="mailto:hello@menz.studio">hello@menz.studio</a></p>
+        </div>
+        <form class="note-form" id="note-form">
+          <label for="note-email">Join the list</label>
+          <p>New arrivals and restocks, a few times a season.</p>
+          <div class="note-row">
+            <input id="note-email" name="email" type="email" placeholder="Email address" required autocomplete="email" />
+            <button class="btn btn-dark" type="submit">Join</button>
+          </div>
+          <p class="form-message" id="note-message" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <a class="logo" href="#top">MENZ</a>
+        <p>Clothes, shoes, and accessories for men.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#shop" data-jump="clothes">Clothes</a>
+        <a href="#shop" data-jump="shoes">Shoes</a>
+        <a href="#shop" data-jump="accessories">Accessories</a>
+        <a href="#about">About</a>
+      </div>
+      <p class="fine">© 2026 MENZ. A sample storefront.</p>
+    </footer>
+
+    <div class="overlay" id="overlay" hidden></div>
+
+    <aside class="drawer" id="cart-drawer" aria-hidden="true" aria-labelledby="cart-title">
+      <div class="drawer-head">
+        <h2 id="cart-title">Your bag</h2>
+        <button type="button" class="icon-btn" id="close-cart" aria-label="Close cart">Close</button>
+      </div>
+      <div class="drawer-body" id="cart-body"></div>
+      <form class="checkout" id="checkout-form" hidden>
+        <h3>Checkout</h3>
+        <label>
+          Full name
+          <input name="name" type="text" required autocomplete="name" />
+        </label>
+        <label>
+          Email
+          <input name="email" type="email" required autocomplete="email" />
+        </label>
+        <label>
+          Shipping address
+          <textarea name="address" rows="3" required autocomplete="street-address"></textarea>
+        </label>
+        <p class="form-message" id="checkout-message" role="status"></p>
+        <button class="btn btn-dark btn-block" type="submit">Place order</button>
+      </form>
+      <div class="drawer-foot" id="cart-foot" hidden>
+        <div class="total-row">
+          <span>Total</span>
+          <strong id="cart-total">$0</strong>
+        </div>
+        <p class="ship-note" id="ship-note"></p>
+        <button class="btn btn-dark btn-block" type="button" id="checkout-btn">Checkout</button>
+      </div>
+    </aside>
+
+    <dialog class="product-dialog" id="product-dialog">
+      <form method="dialog" class="dialog-form" id="product-form">
+        <button class="icon-btn dialog-close" value="cancel" aria-label="Close product">Close</button>
+        <div class="dialog-layout">
+          <div class="dialog-photo" id="dialog-photo"></div>
+          <div class="dialog-copy">
+            <p class="eyebrow" id="dialog-category"></p>
+            <h2 id="dialog-name"></h2>
+            <p class="price" id="dialog-price"></p>
+            <p id="dialog-desc"></p>
+            <fieldset class="sizes" id="size-fieldset">
+              <legend>Size</legend>
+              <div class="size-options" id="size-options"></div>
+            </fieldset>
+            <button class="btn btn-dark" type="submit" value="add">Add to bag</button>
+          </div>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
